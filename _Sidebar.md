@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/ldtteam/PerViamInvenire/wiki)
 - Installation
   - For Players / Server Owners
   - For Modders
