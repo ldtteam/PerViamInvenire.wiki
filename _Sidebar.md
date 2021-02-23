@@ -1,0 +1,13 @@
+- Home
+- Installation
+  - For Players / Server Owners
+  - For Modders
+- Usage
+  - By Players
+  - By Datapack Makers
+  - By Server Owners
+  - By Modders
+- API
+  - Getting Started
+  - Registering a custom pathfinder adaptation
+  - Adapting behaviour
