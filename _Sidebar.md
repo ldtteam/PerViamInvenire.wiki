@@ -1,7 +1,7 @@
 - [Home](https://github.com/ldtteam/PerViamInvenire/wiki)
 - [Installation](https://github.com/ldtteam/PerViamInvenire/wiki/Installation)
-  - [For Players / Server Owners]
-  - For Modders
+  - [For Players / Server Owners](https://github.com/ldtteam/PerViamInvenire/wiki/Installation-Player)
+  - [For Modders](https://github.com/ldtteam/PerViamInvenire/wiki/Installation-Modder)
   - [For ModPack Makers](https://github.com/ldtteam/PerViamInvenire/wiki/Installation-ModPack-Maker)
 - Usage
   - By Players
